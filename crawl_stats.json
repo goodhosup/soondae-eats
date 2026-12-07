@@ -1,39 +1,40 @@
 {
- "generated_at": "2026-11-30T01:33:52",
- "elapsed_sec": 1813,
- "queries": 647,
- "search_fetched": 345,
- "search_cache_hit": 302,
- "search_fail": 0,
- "candidate_posts": 3341,
+ "generated_at": "2026-12-07T00:59:32",
+ "elapsed_sec": 294,
+ "queries": 644,
+ "search_fetched": 302,
+ "search_cache_hit": 0,
+ "search_fail": 1,
+ "candidate_posts": 3374,
  "post_status": {
-  "ok": 1174,
-  "restaurant": 681,
-  "spam": 946,
-  "irrelevant": 540
+  "ok": 1148,
+  "spam": 527,
+  "restaurant": 651,
+  "fetch_fail": 676,
+  "irrelevant": 372
  },
- "valid_posts": 1174,
- "posts_before_merge": 1005,
- "trucks": 490,
+ "valid_posts": 1148,
+ "posts_before_merge": 995,
+ "trucks": 488,
  "with_schedule": 97,
- "with_days": 292,
- "with_phone": 48,
+ "with_days": 287,
+ "with_phone": 47,
  "coord_precision": {
-  "exact": 202,
-  "area": 269,
-  "dong": 19
+  "exact": 199,
+  "area": 267,
+  "dong": 22
  },
- "fresh_90d": 221,
+ "fresh_90d": 223,
  "multi_source_trucks": 107,
  "by_region": {
-  "경기": 168,
-  "서울": 108,
+  "경기": 170,
+  "서울": 107,
   "부산/울산/경남": 42,
-  "인천": 41,
+  "인천": 38,
   "대구/경북": 36,
-  "광주/전남": 33,
+  "광주/전남": 34,
   "충청": 20,
-  "대전/세종": 19,
+  "대전/세종": 18,
   "전북": 10,
   "제주": 8,
   "강원": 5
@@ -79,7 +80,7 @@
   "햅삐순대",
   "효자순대"
  ],
- "http_requests": 2103,
- "blocked": 0,
- "geocode_lookups": 43
+ "http_requests": 306,
+ "blocked": 4,
+ "geocode_lookups": 44
 }
